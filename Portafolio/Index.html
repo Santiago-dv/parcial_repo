@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Santiago Del Valle — Biografía</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- ══ DOT NAV ════════════════════════════════ -->
+<div class="dot-nav" id="dotNav">
+  <a href="#inicio"    class="active"><span class="dot-lbl">Inicio</span>   <span class="dot-pip"></span></a>
+  <a href="#biografia"          ><span class="dot-lbl">Biografía</span><span class="dot-pip"></span></a>
+  <a href="#proyectos"          ><span class="dot-lbl">Proyectos</span><span class="dot-pip"></span></a>
+  <a href="#stack"              ><span class="dot-lbl">Stack</span>    <span class="dot-pip"></span></a>
+  <a href="#contacto"           ><span class="dot-lbl">Contacto</span> <span class="dot-pip"></span></a>
+</div>
+
+<!-- ══ NAVBAR ═══ -->
+<nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#inicio">S.Del Valle</a>
+
+    <button class="navbar-toggler border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+      <ul class="navbar-nav gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#biografia">Biografía</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#stack">Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     INICIO
+══════════════════════════════════════════ -->
+<section id="inicio">
+  <div class="container">
+    <div class="row g-4 stagger">
+
+      <!-- Identity card -->
+      <div class="col-12 col-lg-6">
+        <div class="card card-dark p-4 p-lg-5 position-relative overflow-hidden h-100 d-flex flex-column justify-content-between">
+          <div class="deco-letter">S</div>
+          <div>
+            <div class="avatar-circle mb-4">
+              <i class="bi bi-code-slash"></i>
+            </div>
+            <p class="eyebrow mb-3 text-white-50" style="font-size:.7rem;letter-spacing:2.5px;">
+              Desarrollador Freelance · Barranquilla
+            </p>
+            <h1 class="fw-light text-white mb-3" style="font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.05;">
+              Santiago <em class="fst-italic" style="color:var(--accent2);">Del Valle</em>
+            </h1>
+            <p class="text-secondary fw-light mb-4" style="font-size:.92rem;line-height:1.85;">
+              Desarrollador junior apasionado por construir soluciones web funcionales y limpias.
+              Trabajo con Python, JavaScript, MySQL, HTML &amp; CSS — y me mantengo en constante aprendizaje.
+            </p>
+          </div>
+          <a href="#biografia" class="btn btn-accent px-4 py-2 align-self-start">
+            Conocer más <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div class="col-12 col-lg-6 d-flex flex-column gap-4">
+
+        <!-- Stats card -->
+        <div class="card card-warm p-4">
+          <div class="row g-3 text-center">
+            <div class="col-6">
+              <div class="stat-num">4</div>
+              <div class="stat-lbl mt-1">Proyectos construidos</div>
+            </div>
+            <div class="col-6">
+              <div class="stat-num">6+</div>
+              <div class="stat-lbl mt-1">Tecnologías dominadas</div>
+            </div>
+            <div class="col-6">
+              <div class="stat-num">2</div>
+              <div class="stat-lbl mt-1">Colaboraciones activas</div>
+            </div>
+            <div class="col-6">
+              <div class="stat-num">IA</div>
+              <div class="stat-lbl mt-1">Integración en proyectos reales</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quote card -->
+        <div class="card card-accent p-4 flex-grow-1 d-flex flex-column justify-content-center">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:3.5rem;line-height:.5;color:rgba(255,255,255,.3);">"</div>
+          <p class="fst-italic text-white mb-0 mt-3" style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;line-height:1.7;">
+            Siempre abierto a nuevas oportunidades, aprendizajes y colaboraciones.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     BIOGRAFÍA
+══════════════════════════════════════════ -->
+<section id="biografia">
+  <div class="container">
+
+    <div class="row mb-4 reveal">
+      <div class="col-12">
+        <div class="card card-dark p-4 d-flex flex-row align-items-center justify-content-between">
+          <div>
+            <p class="eyebrow text-white-50 mb-1">Sobre mí</p>
+            <h2 class="text-white fw-light mb-0" style="font-size:2.6rem;">Biografía</h2>
+          </div>
+          <i class="bi bi-person-lines-fill d-none d-md-block" style="font-size:3rem;color:rgba(255,255,255,.07)"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 stagger">
+
+      <!-- Bio text -->
+      <div class="col-12 col-md-8">
+        <div class="card p-4 p-lg-5 h-100">
+          <p class="fw-light mb-3" style="font-size:.95rem;line-height:1.95;color:#4a4036;">
+            Soy Santiago Del Valle, desarrollador junior nacido y radicado en <strong>Barranquilla, Colombia</strong>.
+            Desde temprano me apasioné por la tecnología y la construcción de soluciones digitales que resuelvan problemas reales.
+          </p>
+          <p class="fw-light mb-3" style="font-size:.95rem;line-height:1.95;color:#4a4036;">
+            Me enfoco en escribir código claro, bien estructurado y orientado a resultados concretos.
+            Trabajo tanto de forma independiente como en colaboración con otros desarrolladores,
+            adaptándome fácilmente a diferentes dinámicas de equipo.
+          </p>
+          <p class="fw-light mb-3" style="font-size:.95rem;line-height:1.95;color:#4a4036;">
+            Una de mis mayores fortalezas es la <strong>integración de herramientas de inteligencia artificial</strong>
+            en proyectos reales — desde chatbots con Llama hasta sistemas de predicción con Rasa —
+            lo que me permite construir soluciones más inteligentes y modernas.
+          </p>
+          <p class="fw-light mb-0" style="font-size:.95rem;line-height:1.95;color:#4a4036;">
+            Actualmente colaboro con el semillero de investigación de la <strong>UNIBARRANQUILLA</strong>
+            y continúo desarrollando proyectos propios mientras busco nuevas oportunidades de crecimiento profesional.
+          </p>
+        </div>
+      </div>
+
+      <!-- Fact list -->
+      <div class="col-12 col-md-4">
+        <div class="card card-warm p-4 h-100">
+          <h5 class="mb-4 fw-light" style="font-size:1.3rem;">Datos rápidos</h5>
+          <ul class="list-group list-group-flush" style="background:transparent;">
+            <li class="list-group-item px-0 d-flex flex-column gap-1" style="background:transparent;border-color:var(--border);">
+              <span class="eyebrow" style="font-size:.62rem;">Ubicación</span>
+              <span style="font-size:.9rem;">Barranquilla, Colombia</span>
+            </li>
+            <li class="list-group-item px-0 d-flex flex-column gap-1" style="background:transparent;border-color:var(--border);">
+              <span class="eyebrow" style="font-size:.62rem;">Rol</span>
+              <span style="font-size:.9rem;">Desarrollador Freelance</span>
+            </li>
+            <li class="list-group-item px-0 d-flex flex-column gap-1" style="background:transparent;border-color:var(--border);">
+              <span class="eyebrow" style="font-size:.62rem;">Especialidad</span>
+              <span style="font-size:.9rem;">Desarrollo web + Integración IA</span>
+            </li>
+            <li class="list-group-item px-0 d-flex flex-column gap-1" style="background:transparent;border-color:var(--border);">
+              <span class="eyebrow" style="font-size:.62rem;">Institución</span>
+              <span style="font-size:.9rem;">Semillero de investigación, UNIBARRANQUILLA</span>
+            </li>
+            <li class="list-group-item px-0 border-0 d-flex flex-column gap-2" style="background:transparent;">
+              <span class="eyebrow" style="font-size:.62rem;">Stack principal</span>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge badge-tech rounded-pill px-3 py-2">Python</span>
+                <span class="badge badge-tech rounded-pill px-3 py-2">JavaScript</span>
+                <span class="badge badge-tech rounded-pill px-3 py-2">Flask</span>
+                <span class="badge badge-tech rounded-pill px-3 py-2">MySQL</span>
+                <span class="badge badge-tech rounded-pill px-3 py-2">HTML &amp; CSS</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="row g-4 mt-1 stagger">
+      <div class="col-12 mb-2">
+        <p class="eyebrow">Trayectoria</p>
+        <h3 class="fw-light" style="font-size:1.9rem;">Línea de tiempo</h3>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100">
+          <div class="tl-bar"></div>
+          <p class="tl-year mb-1">Inicio</p>
+          <h6 class="fw-semibold mb-2">Primeros pasos</h6>
+          <p class="fw-light mb-0" style="font-size:.83rem;color:var(--muted);line-height:1.65;">Comienzo explorando HTML, CSS y JavaScript. Descubro la programación como herramienta de creación.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100">
+          <div class="tl-bar"></div>
+          <p class="tl-year mb-1">Python</p>
+          <h6 class="fw-semibold mb-2">Backend &amp; lógica</h6>
+          <p class="fw-light mb-0" style="font-size:.83rem;color:var(--muted);line-height:1.65;">Adopta Python como lenguaje principal. Aprende Flask, MySQL y desarrollo de APIs para proyectos reales.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100">
+          <div class="tl-bar"></div>
+          <p class="tl-year mb-1">Sneaker Resell</p>
+          <h6 class="fw-semibold mb-2">Primer proyecto propio</h6>
+          <p class="fw-light mb-0" style="font-size:.83rem;color:var(--muted);line-height:1.65;">Plataforma completa de compra/reventa de sneakers con autenticación, catálogo dinámico y chatbot con Llama 3.2.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100">
+          <div class="tl-bar"></div>
+          <p class="tl-year mb-1">UNIBARRANQUILLA</p>
+          <h6 class="fw-semibold mb-2">Semillero de investigación</h6>
+          <p class="fw-light mb-0" style="font-size:.83rem;color:var(--muted);line-height:1.65;">Se une al semillero. Desarrolla una IA meteorológica conversacional con Rasa junto a Daniel Romero.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100">
+          <div class="tl-bar"></div>
+          <p class="tl-year mb-1">LLM</p>
+          <h6 class="fw-semibold mb-2">Fine-tuning con Llama 3.1</h6>
+          <p class="fw-light mb-0" style="font-size:.83rem;color:var(--muted);line-height:1.65;">Explora técnicas avanzadas de optimización y fine-tuning de modelos LLM para tareas específicas.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card card-dark p-4 h-100">
+          <div class="tl-bar"></div>
+          <p class="tl-year mb-1" style="color:var(--accent2);">Hoy</p>
+          <h6 class="fw-semibold mb-2 text-white">En constante crecimiento</h6>
+          <p class="fw-light mb-0" style="font-size:.83rem;color:#8a7e72;line-height:1.65;">Disponible para proyectos freelance, colaboraciones y nuevas oportunidades de desarrollo.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROYECTOS
+══════════════════════════════════════════ -->
+<section id="proyectos">
+  <div class="container">
+
+    <div class="row mb-4 reveal">
+      <div class="col-12">
+        <div class="card card-accent p-4 d-flex flex-row align-items-center justify-content-between">
+          <div>
+            <p class="eyebrow mb-1" style="color:rgba(255,255,255,.6);">Lo que he construido</p>
+            <h2 class="text-white fw-light mb-0" style="font-size:2.6rem;">Proyectos</h2>
+          </div>
+          <i class="bi bi-braces d-none d-md-block" style="font-size:3rem;color:rgba(255,255,255,.2)"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 stagger">
+
+      <!-- Proyecto 1 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100 d-flex flex-column">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span style="font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);font-weight:600;">001</span>
+            <span class="badge badge-personal rounded-pill px-3">Personal</span>
+          </div>
+          <h5 class="fw-semibold mb-2">Sneaker Resell</h5>
+          <p class="fw-light flex-grow-1" style="font-size:.85rem;color:var(--muted);line-height:1.7;">
+            Plataforma web para la compra y reventa de sneakers. Catálogo dinámico, autenticación de usuarios, mensajería interna y chatbot de recomendaciones con Llama 3.2.
+          </p>
+          <div class="d-flex flex-wrap gap-2 my-3">
+            <span class="badge badge-tech rounded-pill px-2 py-1">Flask</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">Python</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">SQLite</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">Llama 3.2</span>
+          </div>
+          <a href="https://portafolio-santiagodvq.netlify.app/sneakersresell" target="_blank" class="btn-link-custom">
+            Ver proyecto <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyecto 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100 d-flex flex-column">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span style="font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);font-weight:600;">002</span>
+            <span class="badge badge-personal rounded-pill px-3">Personal</span>
+          </div>
+          <h5 class="fw-semibold mb-2">Calculadora de Interpolación</h5>
+          <p class="fw-light flex-grow-1" style="font-size:.85rem;color:var(--muted);line-height:1.7;">
+            Herramienta web que implementa los 3 métodos de interpolación numérica: Lagrange, Newton y lineal. Desarrollada con JavaScript puro para modelamiento matemático.
+          </p>
+          <div class="d-flex flex-wrap gap-2 my-3">
+            <span class="badge badge-tech rounded-pill px-2 py-1">HTML</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">CSS</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">JavaScript</span>
+          </div>
+          <a href="https://portafolio-santiagodvq.netlify.app/interpolacion" target="_blank" class="btn-link-custom">
+            Ver proyecto <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Big stat card -->
+      <div class="col-12 col-md-12 col-lg-4">
+        <div class="card card-dark p-4 h-100 d-flex flex-column justify-content-center">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:5rem;font-weight:500;color:var(--accent2);line-height:1;">4</div>
+          <div class="eyebrow mt-2 mb-2" style="color:#5a5048;">Proyectos construidos</div>
+          <p style="font-size:.85rem;color:#6a5e52;line-height:1.6;font-weight:300;" class="mb-0">
+            Desde plataformas web completas hasta herramientas matemáticas e inteligencia artificial aplicada.
+          </p>
+        </div>
+      </div>
+
+      <!-- Proyecto 3 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100 d-flex flex-column">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span style="font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);font-weight:600;">003</span>
+            <span class="badge badge-collab rounded-pill px-3">Colaboración</span>
+          </div>
+          <h5 class="fw-semibold mb-2">IA Meteorológica</h5>
+          <p class="fw-light flex-grow-1" style="font-size:.85rem;color:var(--muted);line-height:1.7;">
+            Sistema conversacional de predicción del clima construido con Rasa. Desarrollado junto a Daniel Romero como parte del semillero de investigación de la UNIBARRANQUILLA.
+          </p>
+          <div class="d-flex flex-wrap gap-2 my-3">
+            <span class="badge badge-tech rounded-pill px-2 py-1">Rasa</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">Python</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">NLP</span>
+          </div>
+          <a href="https://portafolio-santiagodvq.netlify.app/ia-meteorologica" target="_blank" class="btn-link-custom">
+            Ver proyecto <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyecto 4 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-4 h-100 d-flex flex-column">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span style="font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);font-weight:600;">004</span>
+            <span class="badge badge-collab rounded-pill px-3">Colaboración</span>
+          </div>
+          <h5 class="fw-semibold mb-2">ML con Llama 3.1</h5>
+          <p class="fw-light flex-grow-1" style="font-size:.85rem;color:var(--muted);line-height:1.7;">
+            Optimización y fine-tuning de Llama 3.1 para tareas específicas. Desarrollado junto a Daniel Romero explorando técnicas avanzadas de ajuste de modelos LLM.
+          </p>
+          <div class="d-flex flex-wrap gap-2 my-3">
+            <span class="badge badge-tech rounded-pill px-2 py-1">Llama 3.1</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">Python</span>
+            <span class="badge badge-tech rounded-pill px-2 py-1">Fine-tuning</span>
+          </div>
+          <a href="https://portafolio-santiagodvq.netlify.app/ml-llama" target="_blank" class="btn-link-custom">
+            Ver proyecto <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Big stat 2 -->
+      <div class="col-12 col-md-12 col-lg-4">
+        <div class="card card-dark p-4 h-100 d-flex flex-column justify-content-center">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:5rem;font-weight:500;color:var(--accent2);line-height:1;">IA</div>
+          <div class="eyebrow mt-2 mb-2" style="color:#5a5048;">Integración real</div>
+          <p style="font-size:.85rem;color:#6a5e52;line-height:1.6;font-weight:300;" class="mb-0">
+            Experiencia con Llama 3.1, Llama 3.2 y Rasa aplicando inteligencia artificial a soluciones concretas.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     STACK TECNOLÓGICO
+══════════════════════════════════════════ -->
+<section id="stack">
+  <div class="container">
+
+    <div class="reveal mb-5">
+      <p class="eyebrow">Herramientas</p>
+      <h2 class="fw-light" style="font-size:2.8rem;">Stack Tecnológico</h2>
+    </div>
+
+    <div class="row g-4 stagger">
+
+      <!-- Big visual card -->
+      <div class="col-12 col-lg-6">
+        <div class="card card-dark p-5 h-100 d-flex flex-column align-items-center justify-content-center text-center">
+          <i class="bi bi-terminal-fill mb-4" style="font-size:5rem;color:rgba(201,169,122,.2)"></i>
+          <p class="eyebrow mb-3" style="color:var(--accent2);">Stack principal</p>
+          <p class="text-white fw-light mb-0" style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;line-height:1.6;">
+            Python · JavaScript<br>Flask · MySQL · IA
+          </p>
+        </div>
+      </div>
+
+      <!-- Stack mini-cards -->
+      <div class="col-12 col-lg-6">
+        <div class="row g-4 h-100">
+
+          <div class="col-6">
+            <div class="stack-box h-100">
+              <h6 class="fw-semibold mb-3">Backend</h6>
+              <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Python</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Flask</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">MySQL</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">SQLite</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div class="stack-box h-100">
+              <h6 class="fw-semibold mb-3">Frontend</h6>
+              <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">HTML &amp; CSS</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">JavaScript</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Bootstrap</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Frameworks básicos</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div class="stack-box h-100">
+              <h6 class="fw-semibold mb-3">Inteligencia Artificial</h6>
+              <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Llama 3.1 / 3.2</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Rasa NLP</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Fine-tuning LLM</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div class="stack-box h-100">
+              <h6 class="fw-semibold mb-3">Otros</h6>
+              <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Git</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Netlify</span></li>
+                <li class="d-flex align-items-center gap-2"><span class="stack-dot"></span><span style="font-size:.85rem;">Trabajo freelance</span></li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CONTACTO
+══════════════════════════════════════════ -->
+<section id="contacto">
+  <div class="container">
+
+    <div class="reveal mb-5">
+      <p class="eyebrow">¿Tienes un proyecto en mente?</p>
+      <h2 class="fw-light" style="font-size:2.8rem;">Contacto</h2>
+    </div>
+
+    <div class="row g-4 stagger">
+
+      <!-- Info card -->
+      <div class="col-12 col-lg-4">
+        <div class="card card-dark p-4 p-lg-5 h-100 d-flex flex-column">
+          <h3 class="text-white fw-light mb-4" style="font-size:1.8rem;">Información<br>de contacto</h3>
+
+          <ul class="list-group list-group-flush flex-grow-1">
+            <li class="list-group-item px-0 d-flex gap-3 align-items-start" style="background:transparent;border-color:rgba(255,255,255,.07);">
+              <div class="d-flex align-items-center justify-content-center rounded-2 flex-shrink-0" style="width:36px;height:36px;background:rgba(255,255,255,.06);color:var(--accent2);">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <div>
+                <div style="font-size:.63rem;letter-spacing:1.5px;text-transform:uppercase;color:#5a5048;font-weight:600;margin-bottom:.2rem;">Correo</div>
+                <a href="mailto:santiagojavier2006@gmail.com" class="text-decoration-none" style="font-size:.88rem;color:#c0b0a0;">santiagojavier2006@gmail.com</a>
+              </div>
+            </li>
+            <li class="list-group-item px-0 d-flex gap-3 align-items-start" style="background:transparent;border-color:rgba(255,255,255,.07);">
+              <div class="d-flex align-items-center justify-content-center rounded-2 flex-shrink-0" style="width:36px;height:36px;background:rgba(255,255,255,.06);color:var(--accent2);">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div>
+                <div style="font-size:.63rem;letter-spacing:1.5px;text-transform:uppercase;color:#5a5048;font-weight:600;margin-bottom:.2rem;">Ubicación</div>
+                <span style="font-size:.88rem;color:#c0b0a0;">Barranquilla, Colombia</span>
+              </div>
+            </li>
+            <li class="list-group-item px-0 d-flex gap-3 align-items-start border-0" style="background:transparent;">
+              <div class="d-flex align-items-center justify-content-center rounded-2 flex-shrink-0" style="width:36px;height:36px;background:rgba(255,255,255,.06);color:var(--accent2);">
+                <i class="bi bi-clock-fill"></i>
+              </div>
+              <div>
+                <div style="font-size:.63rem;letter-spacing:1.5px;text-transform:uppercase;color:#5a5048;font-weight:600;margin-bottom:.2rem;">Tiempo de respuesta</div>
+                <span style="font-size:.88rem;color:#c0b0a0;">Menos de 24 horas</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="d-flex gap-2 mt-4">
+            <a href="https://portafolio-santiagodvq.netlify.app/" target="_blank"
+               class="btn btn-sm rounded-circle d-flex align-items-center justify-content-center"
+               style="width:38px;height:38px;border:1px solid rgba(255,255,255,.1);color:#7a6e62;"
+               title="Portafolio">
+              <i class="bi bi-globe"></i>
+            </a>
+            <a href="mailto:santiagojavier2006@gmail.com"
+               class="btn btn-sm rounded-circle d-flex align-items-center justify-content-center"
+               style="width:38px;height:38px;border:1px solid rgba(255,255,255,.1);color:#7a6e62;"
+               title="Email">
+              <i class="bi bi-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form card -->
+      <div class="col-12 col-lg-8 d-flex flex-column gap-4">
+
+        <div class="card p-4 p-lg-5">
+          <h5 class="fw-light mb-4" style="font-size:1.4rem;">Envía un mensaje</h5>
+
+          <div class="row g-3 mb-3">
+            <div class="col-md-6">
+              <label class="form-label">Nombre</label>
+              <input type="text" class="form-control" placeholder="Tu nombre"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" placeholder="correo@ejemplo.com"/>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Asunto</label>
+            <input type="text" class="form-control" placeholder="Proyecto freelance, colaboración..."/>
+          </div>
+          <div class="mb-4">
+            <label class="form-label">Mensaje</label>
+            <textarea class="form-control" rows="4" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+          </div>
+          <button class="btn btn-dark-custom px-4 py-2 align-self-start"
+                  onclick="window.location.href='mailto:santiagojavier2006@gmail.com'">
+            Enviar <i class="bi bi-arrow-right ms-1"></i>
+          </button>
+        </div>
+
+        <!-- Availability card -->
+        <div class="card card-warm p-4 d-flex flex-row align-items-center gap-3">
+          <div class="avail-dot flex-shrink-0"></div>
+          <div>
+            <div class="fw-semibold mb-1" style="font-size:.95rem;">Disponible para proyectos</div>
+            <div class="fw-light" style="font-size:.85rem;color:var(--muted);">
+              Freelance · Colaboraciones · Oportunidades de aprendizaje — Barranquilla y remoto.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+    <span style="font-family:'Cormorant Garamond',serif;font-size:.95rem;font-style:italic;color:var(--accent2);">
+      Santiago Del Valle
+    </span>
+    <p class="mb-0" style="font-size:.75rem;letter-spacing:1px;color:#3e3630;">
+      © 2025 · Barranquilla, Colombia · Desarrollador Freelance
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Script propio -->
+<script src="main.js"></script>
+</body>
+</html>
